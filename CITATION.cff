@@ -1,0 +1,59 @@
+cff-version: 1.2.0
+message: "If you use the report, its results or the code, please cite this release. Please also cite Stuart and Rubin (2008), the SR08 engine (sr08-replication) and the pilot study (sr08-kelley-pilot)."
+type: software
+title: "Measurement Error and Local/Non-Local Matching on Group-Specific Kelley Scores: The Stuart–Rubin–Kelley Method"
+version: "1.0.0"
+date-released: "2026-12-16"
+# doi is added after Zenodo mints it (next commit)
+# Zenodo reads a single license string. The code is MIT (LICENSE); the report text and
+# figures are CC BY 4.0 (LICENSE-report).
+license: MIT
+repository-code: "https://github.com/wangqiu-syr/sr08-kelley-method"
+keywords:
+  - matching
+  - non-local control groups
+  - measurement error
+  - Kelley true scores
+  - simulation study
+  - multiple imputation
+authors:
+  - family-names: Wang
+    given-names: Qiu
+    affiliation: Syracuse University
+    orcid: "https://orcid.org/0000-0003-1635-8050"
+references:
+  - type: article
+    title: "Matching with multiple control groups with adjustment for group differences"
+    authors:
+      - family-names: Stuart
+        given-names: Elizabeth A.
+      - family-names: Rubin
+        given-names: Donald B.
+    journal: "Journal of Educational and Behavioral Statistics"
+    volume: 33
+    issue: 3
+    start: 279
+    end: 306
+    year: 2008
+    doi: "10.3102/1076998607306078"
+  - type: software
+    title: "Matching with local and non-local control groups: An R rebuild of Stuart and Rubin’s (2008) simulation"
+    authors:
+      - family-names: Wang
+        given-names: Qiu
+        affiliation: Syracuse University
+        orcid: "https://orcid.org/0000-0003-1635-8050"
+    version: "1.1.0"
+    year: 2026
+    doi: "10.5281/zenodo.24412461"
+    repository-code: "https://github.com/wangqiu-syr/sr08-replication"
+  - type: software
+    title: "Kelley scores in the Stuart–Rubin local/non-local matching design: A pilot study under equal reliability"
+    authors:
+      - family-names: Wang
+        given-names: Qiu
+        affiliation: Syracuse University
+        orcid: "https://orcid.org/0000-0003-1635-8050"
+    year: 2026
+    doi: "10.5281/zenodo.25312325"  # all versions (concept DOI); v1.0.0: 10.5281/zenodo.25312326
+    repository-code: "https://github.com/wangqiu-syr/sr08-kelley-pilot"

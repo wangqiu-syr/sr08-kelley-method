@@ -1,0 +1,20 @@
+# Simulation checkpoints and their combined copies (regenerable from the code and seeds);
+# the summaries (.md) and progress logs are kept.
+results/**/*.rds
+results/**/*.tmp
+*.tmp
+
+# Analysis cache (rebuilt from the checkpoints by analysis/analyze_full_v1.R --repass)
+analysis/cache/
+
+# Papers cited in the design (copyright)
+design/*.pdf
+
+# Local files that are never committed
+private/
+.claude/
+
+# R session files
+.Rhistory
+.RData
+.Rproj.user/

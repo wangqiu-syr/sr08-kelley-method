@@ -1,0 +1,3 @@
+# Keep the SR08 engine byte-for-byte (no line-ending conversion on any checkout), so its
+# SHA-256 always matches engines/sr08/PROVENANCE.md.
+engines/sr08/** -text
