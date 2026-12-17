@@ -1,6 +1,6 @@
 # Measurement Error and Local/Non-Local Matching on Group-Specific Kelley Scores: The Stuart–Rubin–Kelley Method
 
-[Qiu Wang](https://orcid.org/0000-0003-1635-8050) (Syracuse University) · Version 1.0.0 · December 2026 · Code and data: https://github.com/wangqiu-syr/sr08-kelley-method
+[Qiu Wang](https://orcid.org/0000-0003-1635-8050) (Syracuse University) · Version 1.0.0 · December 2026 · Code and data: https://github.com/wangqiu-syr/sr08-kelley-method (v1.0.0: https://doi.org/10.5281/zenodo.25315818)
 
 Text and figures: [CC BY 4.0](../LICENSE-report). Code: [MIT](../LICENSE). How to reproduce every number: the [README](../README.md).
 
@@ -406,7 +406,7 @@ reruns the same conditions with the true $\rho$ on the same random draws, so eac
 its correctly specified twin. The results are in Appendix B. The engine draws use seed 2008 and the
 measurement-error draws seed 2009, so all methods share the same base data within a replication (common
 random numbers). The main simulation ran in R 4.4.1, and the reruns and analyses in R 4.5.1 (R Core Team, 2025). Every replication's output is saved.
-Code and data: https://github.com/wangqiu-syr/sr08-kelley-method.
+Code and data: https://github.com/wangqiu-syr/sr08-kelley-method (v1.0.0: https://doi.org/10.5281/zenodo.25315818).
 
 ## 4. Results
 
