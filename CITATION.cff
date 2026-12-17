@@ -4,7 +4,7 @@ type: software
 title: "Measurement Error and Local/Non-Local Matching on Group-Specific Kelley Scores: The Stuart–Rubin–Kelley Method"
 version: "1.0.0"
 date-released: "2026-12-16"
-# doi is added after Zenodo mints it (next commit)
+doi: "10.5281/zenodo.25315817"  # all versions (concept DOI); v1.0.0: 10.5281/zenodo.25315818
 # Zenodo reads a single license string. The code is MIT (LICENSE); the report text and
 # figures are CC BY 4.0 (LICENSE-report).
 license: MIT

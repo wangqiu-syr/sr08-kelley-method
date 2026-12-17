@@ -1,6 +1,6 @@
 # Measurement Error and Local/Non-Local Matching on Group-Specific Kelley Scores: The Stuart–Rubin–Kelley Method
 
-Qiu Wang, Syracuse University · Version 1.0.0 · December 2026 · **[Read the report](report/report.md)** ([PDF](report/report.pdf))
+Qiu Wang, Syracuse University · Version 1.0.0 · December 2026 · DOI [10.5281/zenodo.25315817](https://doi.org/10.5281/zenodo.25315817) · **[Read the report](report/report.md)** ([PDF](report/report.pdf))
 
 This repository is the replication package for the report. The study itself is in [report/report.md](report/report.md): the question, the design, the results and the discussion. This README says how to reproduce every number in it. The simulation engine is the checked rebuild of Stuart and Rubin's (2008) simulation, [sr08-replication v1.1.0](https://github.com/wangqiu-syr/sr08-replication) (Wang, 2026b; https://doi.org/10.5281/zenodo.24412461), used unchanged.
 
@@ -114,7 +114,7 @@ Code, documentation and analyses were developed with Claude (Anthropic) as a cod
 
 ## How to cite
 
-Report and code: Wang, Q. (2026). *Measurement Error and Local/Non-Local Matching on Group-Specific Kelley Scores: The Stuart–Rubin–Kelley Method* (Version 1.0.0) [Computer software and report]. https://github.com/wangqiu-syr/sr08-kelley-method
+Report and code: Wang, Q. (2026). *Measurement Error and Local/Non-Local Matching on Group-Specific Kelley Scores: The Stuart–Rubin–Kelley Method* (Version 1.0.0) [Computer software and report]. Zenodo. https://doi.org/10.5281/zenodo.25315818 (all versions: https://doi.org/10.5281/zenodo.25315817)
 
 Please also cite Stuart and Rubin (2008), the engine and the pilot study:
 
